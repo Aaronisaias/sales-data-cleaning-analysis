@@ -1,0 +1,13 @@
+
+    === Reporte Final ===
+    Fecha:<class 'datetime.datetime'>
+    Archivo Original:desafio_analisis_ventas.csv
+    Archivo Normalizado:datosnormalizados.csv
+    Cantidad de Registros:38
+    Cantidad de Filas Eliminadas:100
+    Cantidad de Columnas:7
+    Cantidad de Filas:38
+    Estado:Completado    
+    === Reporte Finalizado ===
+    
+Se encontraron errores:

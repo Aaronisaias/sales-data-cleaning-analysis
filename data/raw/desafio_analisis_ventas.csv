@@ -1,0 +1,113 @@
+ID_Venta,Cliente,Region,Monto_Venta,Cantidad_Unidades,Metodo_Pago,Fecha_Transaccion
+2001,lucas perez,norte,,300,,
+2002,ana maria rojas,SUR,1250.5,300,Transferencia,
+2003,CARLOS GOMEZ,Este,1250.5,3,tarjeta_credito,2026-03-05
+2004,lucas perez,este,-150.0,-2,,2026-03-05
+2005,sofia martinez,este,-150.0,3,Tarjeta_Credito,05/03/2026
+2006,pedro infante,Norte,3200.0,1,Tarjeta_Credito,
+2007,sofia martinez,,89.99,20,,
+2008,CARLOS GOMEZ,Oeste,1250.5,10,Efectivo,
+2009,pedro infante,,1250.5,10,tarjeta_credito,2026-03-01
+2010,  sofia martinez ,Sur,50000.0,-2,Tarjeta_Credito,01/03/2026
+2011,CARLOS GOMEZ,Sur,450.0,300,efectivo,Error_Fecha
+2012,CARLOS GOMEZ,Sur,450.0,3,tarjeta_credito,Error_Fecha
+2013,pedro infante,Oeste,,300,Efectivo,2026-03-01
+2014,sofia martinez,Sur,50000.0,,efectivo,
+2015,CARLOS GOMEZ,este,3200.0,5,Efectivo,
+2016,sofia martinez,,3200.0,20,Tarjeta_Credito,2026-03-01
+2017,CARLOS GOMEZ,Sur,1250.5,20,efectivo,Error_Fecha
+2018,lucas perez,Oeste,50000.0,3,Tarjeta_Credito,Error_Fecha
+2019,pedro infante,SUR,50000.0,,Efectivo,01/03/2026
+2020,CARLOS GOMEZ,,89.99,20,,01/03/2026
+2021,sofia martinez,Oeste,50000.0,5,Transferencia,Error_Fecha
+2022,,Oeste,,3,Transferencia,Error_Fecha
+2023,  carlos gomez ,SUR,450.0,300,Efectivo,01/03/2026
+2024,lucas perez,norte,89.99,-2,,
+2025,  carlos gomez ,,-150.0,-2,Transferencia,Error_Fecha
+2026,sofia martinez,,,3,efectivo,01/03/2026
+2027,MARIA ELENA SOSA,SUR,-150.0,5,efectivo,Error_Fecha
+2028,,norte,89.99,-2,efectivo,
+2029,,norte,3200.0,3,efectivo,2026-03-01
+2030,  carlos gomez ,,1250.5,,Efectivo,
+2031,  sofia martinez ,este,450.0,5,,01/03/2026
+2032,pedro infante,norte,3200.0,10,Tarjeta_Credito,2026-03-01
+2033,  carlos gomez ,SUR,50000.0,10,Efectivo,
+2034,sofia martinez,Norte,450.0,20,Transferencia,01/03/2026
+2035,pedro infante,Norte,3200.0,1,Efectivo,01/03/2026
+2036,CARLOS GOMEZ,,89.99,300,Transferencia,01/03/2026
+2037,CARLOS GOMEZ,norte,,20,tarjeta_credito,Error_Fecha
+2038,sofia martinez,SUR,3200.0,-2,,05/03/2026
+2039,ana maria rojas,Sur,89.99,3,,05/03/2026
+2040,,Este,,,Tarjeta_Credito,2026-03-01
+2041,  carlos gomez ,Norte,3200.0,3,tarjeta_credito,Error_Fecha
+2042,  sofia martinez ,,-150.0,10,efectivo,Error_Fecha
+2043,,SUR,3200.0,5,efectivo,
+2044,ana maria rojas,Este,89.99,1,efectivo,01/03/2026
+2045,pedro infante,,89.99,300,Tarjeta_Credito,01/03/2026
+2046,pedro infante,este,50000.0,-2,efectivo,Error_Fecha
+2047,pedro infante,Norte,,5,Tarjeta_Credito,Error_Fecha
+2048,CARLOS GOMEZ,Este,-150.0,,,05/03/2026
+2049,sofia martinez,Sur,1250.5,-2,,2026-03-01
+2050,ana maria rojas,Oeste,,3,Efectivo,2026-03-01
+2051,CARLOS GOMEZ,este,,-2,Efectivo,
+2052,  carlos gomez ,SUR,3200.0,20,Transferencia,
+2053,  carlos gomez ,norte,,20,Transferencia,2026-03-01
+2054,sofia martinez,norte,50000.0,300,efectivo,2026-03-01
+2055,  sofia martinez ,Este,,20,Tarjeta_Credito,Error_Fecha
+2056,pedro infante,,89.99,10,Transferencia,2026-03-05
+2057,  sofia martinez ,Este,-150.0,3,efectivo,01/03/2026
+2058,pedro infante,Norte,450.0,20,,2026-03-01
+2059,sofia martinez,Oeste,-150.0,3,Efectivo,01/03/2026
+2060,  carlos gomez ,Norte,,10,,2026-03-05
+2061,  carlos gomez ,norte,,1,Transferencia,Error_Fecha
+2062,ana maria rojas,Este,3200.0,10,Efectivo,Error_Fecha
+2063,,Oeste,-150.0,,Efectivo,2026-03-01
+2064,ana maria rojas,Sur,450.0,5,Efectivo,01/03/2026
+2065,,norte,-150.0,,Transferencia,Error_Fecha
+2066,lucas perez,este,-150.0,1,,Error_Fecha
+2067,  sofia martinez ,Norte,1250.5,20,Tarjeta_Credito,2026-03-01
+2068,pedro infante,Norte,,,tarjeta_credito,2026-03-05
+2069,ana maria rojas,norte,,20,tarjeta_credito,Error_Fecha
+2070,CARLOS GOMEZ,este,-150.0,5,Transferencia,2026-03-01
+2071,sofia martinez,Este,450.0,300,Efectivo,
+2072,ana maria rojas,Sur,50000.0,1,Efectivo,2026-03-05
+2073,lucas perez,norte,3200.0,5,Efectivo,Error_Fecha
+2074,pedro infante,este,89.99,-2,Efectivo,01/03/2026
+2075,  sofia martinez ,este,-150.0,5,Transferencia,2026-03-01
+2076,,Oeste,-150.0,20,Tarjeta_Credito,2026-03-01
+2077,ana maria rojas,,89.99,10,,
+2078,sofia martinez,este,1250.5,5,,
+2079,ana maria rojas,,-150.0,3,Transferencia,01/03/2026
+2080,ana maria rojas,Oeste,89.99,300,Efectivo,05/03/2026
+2081,  carlos gomez ,SUR,89.99,1,efectivo,05/03/2026
+2082,pedro infante,SUR,1250.5,1,tarjeta_credito,Error_Fecha
+2083,pedro infante,Norte,89.99,10,efectivo,01/03/2026
+2084,MARIA ELENA SOSA,este,,-2,Transferencia,
+2085,pedro infante,este,,3,Tarjeta_Credito,2026-03-01
+2086,  carlos gomez ,norte,450.0,,,Error_Fecha
+2087,ana maria rojas,este,89.99,5,tarjeta_credito,2026-03-01
+2088,ana maria rojas,Norte,50000.0,10,Tarjeta_Credito,2026-03-01
+2089,MARIA ELENA SOSA,Este,450.0,10,Efectivo,05/03/2026
+2090,MARIA ELENA SOSA,norte,450.0,300,Tarjeta_Credito,05/03/2026
+2091,  carlos gomez ,Este,1250.5,-2,Transferencia,2026-03-01
+2092,ana maria rojas,Norte,450.0,3,,2026-03-05
+2093,MARIA ELENA SOSA,este,-150.0,,tarjeta_credito,2026-03-01
+2094,MARIA ELENA SOSA,,3200.0,3,Transferencia,2026-03-01
+2095,pedro infante,Sur,1250.5,3,tarjeta_credito,
+2096,,SUR,89.99,1,Tarjeta_Credito,2026-03-05
+2097,sofia martinez,Norte,450.0,10,Tarjeta_Credito,
+2098,pedro infante,Norte,450.0,20,Efectivo,2026-03-01
+2099,CARLOS GOMEZ,,3200.0,5,Transferencia,01/03/2026
+2100,sofia martinez,SUR,3200.0,10,efectivo,Error_Fecha
+2001,lucas perez,norte,,300,,
+2002,ana maria rojas,SUR,1250.5,300,Transferencia,
+2003,CARLOS GOMEZ,Este,1250.5,3,tarjeta_credito,2026-03-05
+2004,lucas perez,este,-150.0,-2,,2026-03-05
+2005,sofia martinez,este,-150.0,3,Tarjeta_Credito,05/03/2026
+2006,pedro infante,Norte,3200.0,1,Tarjeta_Credito,
+2007,sofia martinez,,89.99,20,,
+2008,CARLOS GOMEZ,Oeste,1250.5,10,Efectivo,
+2009,pedro infante,,1250.5,10,tarjeta_credito,2026-03-01
+2010,  sofia martinez ,Sur,50000.0,-2,Tarjeta_Credito,01/03/2026
+2011,CARLOS GOMEZ,Sur,450.0,300,efectivo,Error_Fecha
+2012,CARLOS GOMEZ,Sur,450.0,3,tarjeta_credito,Error_Fecha

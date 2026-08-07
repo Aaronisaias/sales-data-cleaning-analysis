@@ -1,0 +1,39 @@
+ID_Venta,Cliente,Region,Monto_Venta,Cantidad_Unidades,Metodo_Pago,Fecha_Transaccion
+2003,Carlos gomez,Este,1250.5,3.0,Tarjeta_credito,2026-03-05
+2005,Sofia martinez,Este,-150.0,3.0,Tarjeta_credito,05/03/2026
+2010,Sofia martinez,Sur,50000.0,-2.0,Tarjeta_credito,01/03/2026
+2011,Carlos gomez,Sur,450.0,300.0,Efectivo,Error_fecha
+2012,Carlos gomez,Sur,450.0,3.0,Tarjeta_credito,Error_fecha
+2017,Carlos gomez,Sur,1250.5,20.0,Efectivo,Error_fecha
+2018,Lucas perez,Oeste,50000.0,3.0,Tarjeta_credito,Error_fecha
+2021,Sofia martinez,Oeste,50000.0,5.0,Transferencia,Error_fecha
+2023,Carlos gomez,Sur,450.0,300.0,Efectivo,01/03/2026
+2027,Maria elena sosa,Sur,-150.0,5.0,Efectivo,Error_fecha
+2032,Pedro infante,Norte,3200.0,10.0,Tarjeta_credito,2026-03-01
+2034,Sofia martinez,Norte,450.0,20.0,Transferencia,01/03/2026
+2035,Pedro infante,Norte,3200.0,1.0,Efectivo,01/03/2026
+2041,Carlos gomez,Norte,3200.0,3.0,Tarjeta_credito,Error_fecha
+2044,Ana maria rojas,Este,89.99,1.0,Efectivo,01/03/2026
+2046,Pedro infante,Este,50000.0,-2.0,Efectivo,Error_fecha
+2054,Sofia martinez,Norte,50000.0,300.0,Efectivo,2026-03-01
+2057,Sofia martinez,Este,-150.0,3.0,Efectivo,01/03/2026
+2059,Sofia martinez,Oeste,-150.0,3.0,Efectivo,01/03/2026
+2062,Ana maria rojas,Este,3200.0,10.0,Efectivo,Error_fecha
+2064,Ana maria rojas,Sur,450.0,5.0,Efectivo,01/03/2026
+2067,Sofia martinez,Norte,1250.5,20.0,Tarjeta_credito,2026-03-01
+2070,Carlos gomez,Este,-150.0,5.0,Transferencia,2026-03-01
+2072,Ana maria rojas,Sur,50000.0,1.0,Efectivo,2026-03-05
+2073,Lucas perez,Norte,3200.0,5.0,Efectivo,Error_fecha
+2074,Pedro infante,Este,89.99,-2.0,Efectivo,01/03/2026
+2075,Sofia martinez,Este,-150.0,5.0,Transferencia,2026-03-01
+2080,Ana maria rojas,Oeste,89.99,300.0,Efectivo,05/03/2026
+2081,Carlos gomez,Sur,89.99,1.0,Efectivo,05/03/2026
+2082,Pedro infante,Sur,1250.5,1.0,Tarjeta_credito,Error_fecha
+2083,Pedro infante,Norte,89.99,10.0,Efectivo,01/03/2026
+2087,Ana maria rojas,Este,89.99,5.0,Tarjeta_credito,2026-03-01
+2088,Ana maria rojas,Norte,50000.0,10.0,Tarjeta_credito,2026-03-01
+2089,Maria elena sosa,Este,450.0,10.0,Efectivo,05/03/2026
+2090,Maria elena sosa,Norte,450.0,300.0,Tarjeta_credito,05/03/2026
+2091,Carlos gomez,Este,1250.5,-2.0,Transferencia,2026-03-01
+2098,Pedro infante,Norte,450.0,20.0,Efectivo,2026-03-01
+2100,Sofia martinez,Sur,3200.0,10.0,Efectivo,Error_fecha
